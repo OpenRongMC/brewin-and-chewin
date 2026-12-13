@@ -1,0 +1,2408 @@
+items:
+  brewinandchewin:aging_cask:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/aging_cask
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.aging_cask>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:aging_cask
+  brewinandchewin:apple_jelly:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/apple_jelly
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.apple_jelly>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: eat
+            sound: minecraft:entity.generic.eat
+            has_consume_particles: true
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 10
+        saturation: 0.6
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:apple_turnover:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/apple_turnover
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.apple_turnover>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 5
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:aspic_cube:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/aspic_cube
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.aspic_cube>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:beer:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/beer
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.beer>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:beer_tankard:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/beer_tankard
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.beer_tankard>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:bloody_mary:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/bloody_mary
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.bloody_mary>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:bottle_rack:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/bottle_rack
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.bottle_rack>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:bottle_rack
+  brewinandchewin:butterscotch_candy:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/butterscotch_candy
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.butterscotch_candy>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 1
+        saturation: 0.2
+        can_always_eat: false
+  brewinandchewin:candied_corn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/candied_corn
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.candied_corn>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 1
+        saturation: 0.2
+        can_always_eat: false
+  brewinandchewin:cheesy_pasta:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/cheesy_pasta
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.cheesy_pasta>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 14
+        saturation: 0.75
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  brewinandchewin:chopped_liver:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/chopped_liver
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.chopped_liver>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 14
+        saturation: 0.75
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  brewinandchewin:coaster:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/coaster
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.coaster>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:coaster
+  brewinandchewin:cocoa_fudge:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/cocoa_fudge
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.cocoa_fudge>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 0.8
+        can_always_eat: false
+  brewinandchewin:cooked_corn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/cooked_corn
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.cooked_corn>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:cooked_sausage:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/cooked_sausage
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.cooked_sausage>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.9
+        can_always_eat: false
+  brewinandchewin:corn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/corn
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.corn>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 1
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:corn_bread:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/corn_bread
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.corn_bread>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 1
+        can_always_eat: false
+  brewinandchewin:corn_dough:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/corn_dough
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.corn_dough>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:corn_kernels:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/corn_kernels
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.corn_kernels>"
+  brewinandchewin:corn_muffin:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/corn_muffin
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.corn_muffin>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 1
+        can_always_eat: false
+  brewinandchewin:cornmeal:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/cornmeal
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.cornmeal>"
+  brewinandchewin:creamy_onion_soup:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/creamy_onion_soup
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.creamy_onion_soup>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 14
+        saturation: 0.75
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  brewinandchewin:croissant:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/croissant
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.croissant>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 5
+        saturation: 1.2
+        can_always_eat: false
+  brewinandchewin:currant_wine:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/currant_wine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.currant_wine>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 1
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:delicious_tincture:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/delicious_tincture
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.delicious_tincture>"
+  brewinandchewin:dread_nog:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/dread_nog
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.dread_nog>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:egg_grog:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/egg_grog
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.egg_grog>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:fiery_fondue:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/fiery_fondue
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.fiery_fondue>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 14
+        saturation: 0.75
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  brewinandchewin:fiery_fondue_pot:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/fiery_fondue_pot
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.fiery_fondue_pot>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:fiery_fondue_pot
+  brewinandchewin:flaxen_cheese_wedge:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/flaxen_cheese_wedge
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.flaxen_cheese_wedge>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 1
+        can_always_eat: false
+  brewinandchewin:flaxen_cheese_wheel:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/flaxen_cheese_wheel
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.flaxen_cheese_wheel>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:flaxen_cheese_wheel
+  brewinandchewin:glittering_grenadine:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/glittering_grenadine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.glittering_grenadine>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:glow_berry_marmalade:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/glow_berry_marmalade
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.glow_berry_marmalade>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: eat
+            sound: minecraft:entity.generic.eat
+            has_consume_particles: true
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.4
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:glow_berry_meringue_pie:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/glow_berry_meringue_pie
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.glow_berry_meringue_pie>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:glow_berry_meringue_pie
+  brewinandchewin:glow_brownie:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/glow_brownie
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.glow_brownie>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:grits:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/grits
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.grits>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.5
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  brewinandchewin:haggis:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/haggis
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.haggis>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.8
+        can_always_eat: false
+  brewinandchewin:ham_and_cheese_sandwich:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/ham_and_cheese_sandwich
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.ham_and_cheese_sandwich>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 9
+        saturation: 1
+        can_always_eat: false
+  brewinandchewin:heating_cask:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/heating_cask
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.heating_cask>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:heating_cask
+  brewinandchewin:horror_lasagna:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/horror_lasagna
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.horror_lasagna>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 16
+        saturation: 0.55
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  brewinandchewin:ice_crate:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/ice_crate
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.ice_crate>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:ice_crate
+  brewinandchewin:innards:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/innards
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.innards>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.2
+        can_always_eat: false
+  brewinandchewin:jam_sandwich:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/jam_sandwich
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.jam_sandwich>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:jerky:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/jerky
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.jerky>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 3
+        saturation: 0.7
+        can_always_eat: false
+  brewinandchewin:keg:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/keg
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.keg>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:keg
+  brewinandchewin:kimchi:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/kimchi
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.kimchi>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:kippers:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/kippers
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.kippers>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.5
+        can_always_eat: false
+  brewinandchewin:kombucha:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/kombucha
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.kombucha>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.label>"
+  brewinandchewin:maple_fudge:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/maple_fudge
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.maple_fudge>"
+      food:
+        nutrition: 7
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:mead:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/mead
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.mead>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:old_wine:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/old_wine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.old_wine>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 1
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:pale_jane:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/pale_jane
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.pale_jane>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:pickled_pickles:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/pickled_pickles
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.pickled_pickles>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 0.3
+        can_always_eat: false
+  brewinandchewin:pizza:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/pizza
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.pizza>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:pizza
+  brewinandchewin:pizza_slice:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/pizza_slice
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.pizza_slice>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 5
+        saturation: 1
+        can_always_eat: false
+  brewinandchewin:popped_corn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/popped_corn
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.popped_corn>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:pumpkin_roll:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/pumpkin_roll
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.pumpkin_roll>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:pumpkin_roll
+  brewinandchewin:quiche:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/quiche
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.quiche>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:quiche
+  brewinandchewin:quiche_slice:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/quiche_slice
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.quiche_slice>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 0.8
+        can_always_eat: false
+  brewinandchewin:raw_croissant:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/raw_croissant
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.raw_croissant>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:raw_muffin:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/raw_muffin
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.raw_muffin>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:raw_sausage:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/raw_sausage
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.raw_sausage>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 3
+        saturation: 0.6
+        can_always_eat: false
+  brewinandchewin:red_grape_seeds:
+    material: wheat_seeds
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/red_grape_seeds
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.red_grape_seeds>"
+  brewinandchewin:red_grapes:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/red_grapes
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.red_grapes>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.3
+        can_always_eat: false
+  brewinandchewin:red_rum:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/red_rum
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.red_rum>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:red_wine:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/red_wine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.red_wine>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 1
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:rennet:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/rennet
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.rennet>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 1
+        saturation: 0.2
+        can_always_eat: false
+  brewinandchewin:rice_pudding:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/rice_pudding
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.rice_pudding>"
+      food:
+        nutrition: 12
+        saturation: 0.8
+        can_always_eat: false
+  brewinandchewin:rice_wine:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/rice_wine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.rice_wine>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 1
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:rich_chocolate_cake:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/rich_chocolate_cake
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.rich_chocolate_cake>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:rich_chocolate_cake
+  brewinandchewin:saccharine_rum:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/saccharine_rum
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.saccharine_rum>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:salty_folly:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/salty_folly
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.salty_folly>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:scarlet_cheese_wedge:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/scarlet_cheese_wedge
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.scarlet_cheese_wedge>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 1
+        can_always_eat: false
+  brewinandchewin:scarlet_cheese_wheel:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/scarlet_cheese_wheel
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.scarlet_cheese_wheel>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:scarlet_cheese_wheel
+  brewinandchewin:scarlet_pierogi:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/scarlet_pierogi
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.scarlet_pierogi>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 12
+        saturation: 1
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  brewinandchewin:sickening_tincture:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/sickening_tincture
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.sickening_tincture>"
+  brewinandchewin:slice_of_glow_berry_meringue_pie:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/slice_of_glow_berry_meringue_pie
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.slice_of_glow_berry_meringue_pie>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 3
+        saturation: 0.2
+        can_always_eat: false
+  brewinandchewin:slice_of_pumpkin_roll:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/slice_of_pumpkin_roll
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.slice_of_pumpkin_roll>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 3
+        saturation: 1
+        can_always_eat: false
+  brewinandchewin:slice_of_rich_chocolate_cake:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/slice_of_rich_chocolate_cake
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.slice_of_rich_chocolate_cake>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.2
+        can_always_eat: false
+  brewinandchewin:steel_toe_stout:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/steel_toe_stout
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.steel_toe_stout>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:strongroot_ale:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/strongroot_ale
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.strongroot_ale>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:sweet_berry_jam:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/sweet_berry_jam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.sweet_berry_jam>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: eat
+            sound: minecraft:entity.generic.eat
+            has_consume_particles: true
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.4
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:tankard:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/tankard
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.tankard>"
+  brewinandchewin:tortilla:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/tortilla
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.tortilla>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 1
+        can_always_eat: false
+  brewinandchewin:trellis:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/trellis
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.trellis>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:trellis
+  brewinandchewin:twisted_wine:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/twisted_wine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.twisted_wine>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 1
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:unripe_flaxen_cheese_wheel:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/unripe_flaxen_cheese_wheel
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.unripe_flaxen_cheese_wheel>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:unripe_flaxen_cheese_wheel
+  brewinandchewin:unripe_scarlet_cheese_wheel:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/unripe_scarlet_cheese_wheel
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.unripe_scarlet_cheese_wheel>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:unripe_scarlet_cheese_wheel
+  brewinandchewin:vegetable_omelet:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/vegetable_omelet
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.vegetable_omelet>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 12
+        saturation: 0.8
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  brewinandchewin:verruca_wine:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/verruca_wine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.verruca_wine>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 1
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:vodka:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/vodka
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.vodka>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 1
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:white_grape_seeds:
+    material: wheat_seeds
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/white_grape_seeds
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.white_grape_seeds>"
+  brewinandchewin:white_grapes:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/white_grapes
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.white_grapes>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.3
+        can_always_eat: false
+  brewinandchewin:white_wine:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/white_wine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.white_wine>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 1
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  brewinandchewin:wild_corn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wild_corn
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wild_corn>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:wild_corn
+  brewinandchewin:wild_grapes:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wild_grapes
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wild_grapes>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:wild_grapes
+  brewinandchewin:wine/currant_wine_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/currant_wine_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/currant_wine_fine>"
+  brewinandchewin:wine/currant_wine_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/currant_wine_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/currant_wine_foam>"
+  brewinandchewin:wine/currant_wine_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/currant_wine_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/currant_wine_foam_fine>"
+  brewinandchewin:wine/currant_wine_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/currant_wine_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/currant_wine_foam_label>"
+  brewinandchewin:wine/currant_wine_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/currant_wine_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/currant_wine_foam_label_fine>"
+  brewinandchewin:wine/currant_wine_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/currant_wine_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/currant_wine_label>"
+  brewinandchewin:wine/currant_wine_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/currant_wine_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/currant_wine_label_fine>"
+  brewinandchewin:wine/old_wine_0_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_0_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_0_fine>"
+  brewinandchewin:wine/old_wine_0_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_0_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_0_foam>"
+  brewinandchewin:wine/old_wine_0_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_0_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_0_foam_fine>"
+  brewinandchewin:wine/old_wine_0_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_0_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_0_foam_label>"
+  brewinandchewin:wine/old_wine_0_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_0_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_0_foam_label_fine>"
+  brewinandchewin:wine/old_wine_0_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_0_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_0_label>"
+  brewinandchewin:wine/old_wine_0_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_0_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_0_label_fine>"
+  brewinandchewin:wine/old_wine_1:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_1
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_1>"
+  brewinandchewin:wine/old_wine_1_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_1_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_1_fine>"
+  brewinandchewin:wine/old_wine_1_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_1_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_1_foam>"
+  brewinandchewin:wine/old_wine_1_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_1_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_1_foam_fine>"
+  brewinandchewin:wine/old_wine_1_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_1_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_1_foam_label>"
+  brewinandchewin:wine/old_wine_1_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_1_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_1_foam_label_fine>"
+  brewinandchewin:wine/old_wine_1_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_1_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_1_label>"
+  brewinandchewin:wine/old_wine_1_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_1_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_1_label_fine>"
+  brewinandchewin:wine/old_wine_2:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_2
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_2>"
+  brewinandchewin:wine/old_wine_2_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_2_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_2_fine>"
+  brewinandchewin:wine/old_wine_2_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_2_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_2_foam>"
+  brewinandchewin:wine/old_wine_2_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_2_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_2_foam_fine>"
+  brewinandchewin:wine/old_wine_2_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_2_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_2_foam_label>"
+  brewinandchewin:wine/old_wine_2_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_2_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_2_foam_label_fine>"
+  brewinandchewin:wine/old_wine_2_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_2_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_2_label>"
+  brewinandchewin:wine/old_wine_2_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_2_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_2_label_fine>"
+  brewinandchewin:wine/old_wine_3:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_3
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_3>"
+  brewinandchewin:wine/old_wine_3_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_3_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_3_fine>"
+  brewinandchewin:wine/old_wine_3_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_3_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_3_foam>"
+  brewinandchewin:wine/old_wine_3_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_3_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_3_foam_fine>"
+  brewinandchewin:wine/old_wine_3_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_3_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_3_foam_label>"
+  brewinandchewin:wine/old_wine_3_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_3_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_3_foam_label_fine>"
+  brewinandchewin:wine/old_wine_3_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_3_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_3_label>"
+  brewinandchewin:wine/old_wine_3_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_3_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_3_label_fine>"
+  brewinandchewin:wine/old_wine_4:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_4
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_4>"
+  brewinandchewin:wine/old_wine_4_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_4_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_4_fine>"
+  brewinandchewin:wine/old_wine_4_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_4_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_4_foam>"
+  brewinandchewin:wine/old_wine_4_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_4_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_4_foam_fine>"
+  brewinandchewin:wine/old_wine_4_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_4_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_4_foam_label>"
+  brewinandchewin:wine/old_wine_4_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_4_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_4_foam_label_fine>"
+  brewinandchewin:wine/old_wine_4_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_4_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_4_label>"
+  brewinandchewin:wine/old_wine_4_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_4_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_4_label_fine>"
+  brewinandchewin:wine/old_wine_5:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_5
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_5>"
+  brewinandchewin:wine/old_wine_5_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_5_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_5_fine>"
+  brewinandchewin:wine/old_wine_5_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_5_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_5_foam>"
+  brewinandchewin:wine/old_wine_5_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_5_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_5_foam_fine>"
+  brewinandchewin:wine/old_wine_5_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_5_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_5_foam_label>"
+  brewinandchewin:wine/old_wine_5_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_5_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_5_foam_label_fine>"
+  brewinandchewin:wine/old_wine_5_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_5_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_5_label>"
+  brewinandchewin:wine/old_wine_5_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_5_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_5_label_fine>"
+  brewinandchewin:wine/old_wine_6:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_6
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_6>"
+  brewinandchewin:wine/old_wine_6_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_6_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_6_fine>"
+  brewinandchewin:wine/old_wine_6_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_6_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_6_foam>"
+  brewinandchewin:wine/old_wine_6_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_6_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_6_foam_fine>"
+  brewinandchewin:wine/old_wine_6_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_6_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_6_foam_label>"
+  brewinandchewin:wine/old_wine_6_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_6_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_6_foam_label_fine>"
+  brewinandchewin:wine/old_wine_6_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_6_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_6_label>"
+  brewinandchewin:wine/old_wine_6_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_6_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_6_label_fine>"
+  brewinandchewin:wine/old_wine_7:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_7
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_7>"
+  brewinandchewin:wine/old_wine_7_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_7_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_7_fine>"
+  brewinandchewin:wine/old_wine_7_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_7_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_7_foam>"
+  brewinandchewin:wine/old_wine_7_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_7_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_7_foam_fine>"
+  brewinandchewin:wine/old_wine_7_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_7_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_7_foam_label>"
+  brewinandchewin:wine/old_wine_7_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_7_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_7_foam_label_fine>"
+  brewinandchewin:wine/old_wine_7_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_7_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_7_label>"
+  brewinandchewin:wine/old_wine_7_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_7_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_7_label_fine>"
+  brewinandchewin:wine/old_wine_8:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_8
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_8>"
+  brewinandchewin:wine/old_wine_8_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_8_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_8_fine>"
+  brewinandchewin:wine/old_wine_8_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_8_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_8_foam>"
+  brewinandchewin:wine/old_wine_8_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_8_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_8_foam_fine>"
+  brewinandchewin:wine/old_wine_8_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_8_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_8_foam_label>"
+  brewinandchewin:wine/old_wine_8_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_8_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_8_foam_label_fine>"
+  brewinandchewin:wine/old_wine_8_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_8_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_8_label>"
+  brewinandchewin:wine/old_wine_8_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/old_wine_8_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/old_wine_8_label_fine>"
+  brewinandchewin:wine/red_wine_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/red_wine_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/red_wine_fine>"
+  brewinandchewin:wine/red_wine_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/red_wine_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/red_wine_foam>"
+  brewinandchewin:wine/red_wine_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/red_wine_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/red_wine_foam_fine>"
+  brewinandchewin:wine/red_wine_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/red_wine_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/red_wine_foam_label>"
+  brewinandchewin:wine/red_wine_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/red_wine_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/red_wine_foam_label_fine>"
+  brewinandchewin:wine/red_wine_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/red_wine_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/red_wine_label>"
+  brewinandchewin:wine/red_wine_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/red_wine_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/red_wine_label_fine>"
+  brewinandchewin:wine/rice_wine_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/rice_wine_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/rice_wine_fine>"
+  brewinandchewin:wine/rice_wine_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/rice_wine_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/rice_wine_foam>"
+  brewinandchewin:wine/rice_wine_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/rice_wine_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/rice_wine_foam_fine>"
+  brewinandchewin:wine/rice_wine_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/rice_wine_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/rice_wine_foam_label>"
+  brewinandchewin:wine/rice_wine_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/rice_wine_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/rice_wine_foam_label_fine>"
+  brewinandchewin:wine/rice_wine_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/rice_wine_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/rice_wine_label>"
+  brewinandchewin:wine/rice_wine_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/rice_wine_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/rice_wine_label_fine>"
+  brewinandchewin:wine/twisted_wine_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/twisted_wine_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/twisted_wine_fine>"
+  brewinandchewin:wine/twisted_wine_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/twisted_wine_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/twisted_wine_foam>"
+  brewinandchewin:wine/twisted_wine_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/twisted_wine_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/twisted_wine_foam_fine>"
+  brewinandchewin:wine/twisted_wine_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/twisted_wine_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/twisted_wine_foam_label>"
+  brewinandchewin:wine/twisted_wine_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/twisted_wine_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/twisted_wine_foam_label_fine>"
+  brewinandchewin:wine/twisted_wine_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/twisted_wine_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/twisted_wine_label>"
+  brewinandchewin:wine/twisted_wine_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/twisted_wine_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/twisted_wine_label_fine>"
+  brewinandchewin:wine/verruca_wine_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/verruca_wine_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/verruca_wine_fine>"
+  brewinandchewin:wine/verruca_wine_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/verruca_wine_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/verruca_wine_foam>"
+  brewinandchewin:wine/verruca_wine_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/verruca_wine_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/verruca_wine_foam_fine>"
+  brewinandchewin:wine/verruca_wine_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/verruca_wine_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/verruca_wine_foam_label>"
+  brewinandchewin:wine/verruca_wine_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/verruca_wine_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/verruca_wine_foam_label_fine>"
+  brewinandchewin:wine/verruca_wine_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/verruca_wine_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/verruca_wine_label>"
+  brewinandchewin:wine/verruca_wine_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/verruca_wine_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/verruca_wine_label_fine>"
+  brewinandchewin:wine/vodka_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/vodka_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/vodka_fine>"
+  brewinandchewin:wine/vodka_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/vodka_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/vodka_foam>"
+  brewinandchewin:wine/vodka_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/vodka_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/vodka_foam_fine>"
+  brewinandchewin:wine/vodka_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/vodka_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/vodka_foam_label>"
+  brewinandchewin:wine/vodka_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/vodka_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/vodka_foam_label_fine>"
+  brewinandchewin:wine/vodka_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/vodka_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/vodka_label>"
+  brewinandchewin:wine/vodka_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/vodka_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/vodka_label_fine>"
+  brewinandchewin:wine/white_wine_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/white_wine_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/white_wine_fine>"
+  brewinandchewin:wine/white_wine_foam:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/white_wine_foam
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/white_wine_foam>"
+  brewinandchewin:wine/white_wine_foam_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/white_wine_foam_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/white_wine_foam_fine>"
+  brewinandchewin:wine/white_wine_foam_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/white_wine_foam_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/white_wine_foam_label>"
+  brewinandchewin:wine/white_wine_foam_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/white_wine_foam_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/white_wine_foam_label_fine>"
+  brewinandchewin:wine/white_wine_label:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/white_wine_label
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/white_wine_label>"
+  brewinandchewin:wine/white_wine_label_fine:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/wine/white_wine_label_fine
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.wine/white_wine_label_fine>"
+  brewinandchewin:withering_dross:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:item/withering_dross
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.withering_dross>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: brewinandchewin:tankard
+  brewinandchewin:corn_crop:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:block/corn_crop_0
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.corn_crop>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:corn_crop
+  brewinandchewin:glittering_grenadine_model:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:block/glittering_grenadine_model
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.glittering_grenadine_model>"
+  brewinandchewin:red_grape_bush:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:block/red_grape_bush
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.red_grape_bush>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:red_grape_bush
+  brewinandchewin:red_grape_stem:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:block/red_grape_stem
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.red_grape_stem>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:red_grape_stem
+  brewinandchewin:red_rope_grape:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:block/red_rope_grape
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.red_rope_grape>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:red_rope_grape
+  brewinandchewin:trellis_grape:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:block/trellis_grape
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.trellis_grape>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:trellis_grape
+  brewinandchewin:white_grape_bush:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:block/white_grape_bush
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.white_grape_bush>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:white_grape_bush
+  brewinandchewin:white_grape_stem:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:block/white_grape_stem
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.white_grape_stem>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:white_grape_stem
+  brewinandchewin:white_rope_grape:
+    material: paper
+    model:
+      type: minecraft:model
+      path: brewinandchewin:block/white_rope_grape
+    data:
+      item_name: "<!i><lang:item.brewinandchewin.white_rope_grape>"
+    behavior:
+      type: block_item
+      block: brewinandchewin:white_rope_grape

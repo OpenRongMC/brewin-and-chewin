@@ -1,0 +1,25 @@
+recipes:
+  brewinandchewin:paper_tankard:
+    type: shaped
+    pattern: ["p p", "i i", "ppp"]
+    ingredients:
+      p: "#minecraft:planks"
+      i: minecraft:iron_nugget
+    result: {id: "brewinandchewin:tankard", count: 4}
+  brewinandchewin:paper_beer_tankard:
+    type: shapeless
+    ingredients: ["brewinandchewin:beer"]
+    result: {id: "brewinandchewin:beer_tankard", count: 1}
+  brewinandchewin:paper_keg:
+    type: shaped
+    pattern:
+    - ipi
+    - ihi
+    - ppp
+    ingredients:
+      h: minecraft:honeycomb
+      i: minecraft:iron_ingot
+      p: '#minecraft:planks'
+    result:
+      id: brewinandchewin:keg
+      count: 1

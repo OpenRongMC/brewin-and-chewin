@@ -1,0 +1,2831 @@
+blocks:
+  brewinandchewin:aging_cask:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:aging_cask
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        occupied:
+          type: boolean
+          default: false
+      appearances:
+        "facing=north,occupied=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:aging_cask
+        "facing=north,occupied=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:aging_cask
+        "facing=east,occupied=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:aging_cask
+            yaw: -90
+        "facing=east,occupied=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:aging_cask
+            yaw: -90
+        "facing=south,occupied=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:aging_cask
+            yaw: 180
+        "facing=south,occupied=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:aging_cask
+            yaw: 180
+        "facing=west,occupied=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:aging_cask
+            yaw: 90
+        "facing=west,occupied=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:aging_cask
+            yaw: 90
+      variants:
+        "facing=north,occupied=false":
+          appearance: "facing=north,occupied=false"
+        "facing=north,occupied=true":
+          appearance: "facing=north,occupied=true"
+        "facing=east,occupied=false":
+          appearance: "facing=east,occupied=false"
+        "facing=east,occupied=true":
+          appearance: "facing=east,occupied=true"
+        "facing=south,occupied=false":
+          appearance: "facing=south,occupied=false"
+        "facing=south,occupied=true":
+          appearance: "facing=south,occupied=true"
+        "facing=west,occupied=false":
+          appearance: "facing=west,occupied=false"
+        "facing=west,occupied=true":
+          appearance: "facing=west,occupied=true"
+  brewinandchewin:bottle_rack:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:bottle_rack
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        large:
+          type: boolean
+          default: false
+        waterlogged:
+          type: boolean
+          default: false
+      appearances:
+        "facing=north,large=false,waterlogged=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+        "facing=north,large=false,waterlogged=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+        "facing=north,large=true,waterlogged=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+        "facing=north,large=true,waterlogged=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+        "facing=east,large=false,waterlogged=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: -90
+        "facing=east,large=false,waterlogged=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: -90
+        "facing=east,large=true,waterlogged=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: -90
+        "facing=east,large=true,waterlogged=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: -90
+        "facing=south,large=false,waterlogged=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: 180
+        "facing=south,large=false,waterlogged=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: 180
+        "facing=south,large=true,waterlogged=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: 180
+        "facing=south,large=true,waterlogged=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: 180
+        "facing=west,large=false,waterlogged=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: 90
+        "facing=west,large=false,waterlogged=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: 90
+        "facing=west,large=true,waterlogged=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: 90
+        "facing=west,large=true,waterlogged=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:bottle_rack
+            yaw: 90
+      variants:
+        "facing=north,large=false,waterlogged=false":
+          appearance: "facing=north,large=false,waterlogged=false"
+        "facing=north,large=false,waterlogged=true":
+          appearance: "facing=north,large=false,waterlogged=true"
+        "facing=north,large=true,waterlogged=false":
+          appearance: "facing=north,large=true,waterlogged=false"
+        "facing=north,large=true,waterlogged=true":
+          appearance: "facing=north,large=true,waterlogged=true"
+        "facing=east,large=false,waterlogged=false":
+          appearance: "facing=east,large=false,waterlogged=false"
+        "facing=east,large=false,waterlogged=true":
+          appearance: "facing=east,large=false,waterlogged=true"
+        "facing=east,large=true,waterlogged=false":
+          appearance: "facing=east,large=true,waterlogged=false"
+        "facing=east,large=true,waterlogged=true":
+          appearance: "facing=east,large=true,waterlogged=true"
+        "facing=south,large=false,waterlogged=false":
+          appearance: "facing=south,large=false,waterlogged=false"
+        "facing=south,large=false,waterlogged=true":
+          appearance: "facing=south,large=false,waterlogged=true"
+        "facing=south,large=true,waterlogged=false":
+          appearance: "facing=south,large=true,waterlogged=false"
+        "facing=south,large=true,waterlogged=true":
+          appearance: "facing=south,large=true,waterlogged=true"
+        "facing=west,large=false,waterlogged=false":
+          appearance: "facing=west,large=false,waterlogged=false"
+        "facing=west,large=false,waterlogged=true":
+          appearance: "facing=west,large=false,waterlogged=true"
+        "facing=west,large=true,waterlogged=false":
+          appearance: "facing=west,large=true,waterlogged=false"
+        "facing=west,large=true,waterlogged=true":
+          appearance: "facing=west,large=true,waterlogged=true"
+  brewinandchewin:corn_crop:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:corn_crop
+    settings:
+      hardness: 0
+      resistance: 0
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.crop.break
+        place: minecraft:item.crop.plant
+        hit: minecraft:block.grass.hit
+        step: minecraft:block.grass.step
+        fall: minecraft:block.grass.fall
+      tags:
+        - minecraft:mineable/axe
+        - minecraft:crops
+    behaviors:
+      - type: liquid_flowable_block
+      - type: crop_block
+        grow_speed: 0.125
+      - type: bush_block
+        bottom_blocks:
+          - minecraft:farmland
+          - minecraft:dirt
+          - brewinandchewin:rich_soil
+          - brewinandchewin:rich_soil_farmland
+    states:
+      properties:
+        age:
+          type: int
+          default: 0
+          min: 0
+          max: 7
+        section:
+          type: int
+          default: 0
+          min: 0
+          max: 2
+      appearances:
+        "age=0,section=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=0,section=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=0,section=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=1,section=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=1,section=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=1,section=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=2,section=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=2,section=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=2,section=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=3,section=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=3,section=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=3,section=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=4,section=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=4,section=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=4,section=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=5,section=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=5,section=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=5,section=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=6,section=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=6,section=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=6,section=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=7,section=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=7,section=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+        "age=7,section=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:corn_crop
+      variants:
+        "age=0,section=0":
+          appearance: "age=0,section=0"
+        "age=0,section=1":
+          appearance: "age=0,section=1"
+        "age=0,section=2":
+          appearance: "age=0,section=2"
+        "age=1,section=0":
+          appearance: "age=1,section=0"
+        "age=1,section=1":
+          appearance: "age=1,section=1"
+        "age=1,section=2":
+          appearance: "age=1,section=2"
+        "age=2,section=0":
+          appearance: "age=2,section=0"
+        "age=2,section=1":
+          appearance: "age=2,section=1"
+        "age=2,section=2":
+          appearance: "age=2,section=2"
+        "age=3,section=0":
+          appearance: "age=3,section=0"
+        "age=3,section=1":
+          appearance: "age=3,section=1"
+        "age=3,section=2":
+          appearance: "age=3,section=2"
+        "age=4,section=0":
+          appearance: "age=4,section=0"
+        "age=4,section=1":
+          appearance: "age=4,section=1"
+        "age=4,section=2":
+          appearance: "age=4,section=2"
+        "age=5,section=0":
+          appearance: "age=5,section=0"
+        "age=5,section=1":
+          appearance: "age=5,section=1"
+        "age=5,section=2":
+          appearance: "age=5,section=2"
+        "age=6,section=0":
+          appearance: "age=6,section=0"
+        "age=6,section=1":
+          appearance: "age=6,section=1"
+        "age=6,section=2":
+          appearance: "age=6,section=2"
+        "age=7,section=0":
+          appearance: "age=7,section=0"
+        "age=7,section=1":
+          appearance: "age=7,section=1"
+        "age=7,section=2":
+          appearance: "age=7,section=2"
+  brewinandchewin:fiery_fondue_pot:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:fiery_fondue_pot
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        level:
+          type: int
+          default: 1
+          min: 1
+          max: 3
+      appearances:
+        "facing=north,level=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+        "facing=south,level=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+            yaw: 180
+        "facing=west,level=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+            yaw: 90
+        "facing=east,level=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+            yaw: -90
+        "facing=north,level=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+        "facing=south,level=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+            yaw: 180
+        "facing=west,level=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+            yaw: 90
+        "facing=east,level=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+            yaw: -90
+        "facing=north,level=3":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+        "facing=south,level=3":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+            yaw: 180
+        "facing=west,level=3":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+            yaw: 90
+        "facing=east,level=3":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:fiery_fondue_pot
+            yaw: -90
+      variants:
+        "facing=north,level=1":
+          appearance: "facing=north,level=1"
+        "facing=south,level=1":
+          appearance: "facing=south,level=1"
+        "facing=west,level=1":
+          appearance: "facing=west,level=1"
+        "facing=east,level=1":
+          appearance: "facing=east,level=1"
+        "facing=north,level=2":
+          appearance: "facing=north,level=2"
+        "facing=south,level=2":
+          appearance: "facing=south,level=2"
+        "facing=west,level=2":
+          appearance: "facing=west,level=2"
+        "facing=east,level=2":
+          appearance: "facing=east,level=2"
+        "facing=north,level=3":
+          appearance: "facing=north,level=3"
+        "facing=south,level=3":
+          appearance: "facing=south,level=3"
+        "facing=west,level=3":
+          appearance: "facing=west,level=3"
+        "facing=east,level=3":
+          appearance: "facing=east,level=3"
+  brewinandchewin:flaxen_cheese_wheel:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:flaxen_cheese_wheel
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        servings:
+          type: int
+          default: 3
+          min: 0
+          max: 3
+      appearances:
+        "servings=3":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:flaxen_cheese_wheel
+        "servings=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:flaxen_cheese_wheel
+        "servings=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:flaxen_cheese_wheel
+        "servings=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:flaxen_cheese_wheel
+      variants:
+        "servings=3":
+          appearance: "servings=3"
+        "servings=2":
+          appearance: "servings=2"
+        "servings=1":
+          appearance: "servings=1"
+        "servings=0":
+          appearance: "servings=0"
+  brewinandchewin:glow_berry_meringue_pie:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:glow_berry_meringue_pie
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        bites:
+          type: int
+          default: 0
+          min: 0
+          max: 3
+        facing:
+          type: 4-direction
+          default: north
+      appearances:
+        "bites=0,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+        "bites=0,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: -90
+        "bites=0,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: 180
+        "bites=0,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: 90
+        "bites=1,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+        "bites=1,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: -90
+        "bites=1,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: 180
+        "bites=1,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: 90
+        "bites=2,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+        "bites=2,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: -90
+        "bites=2,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: 180
+        "bites=2,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: 90
+        "bites=3,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+        "bites=3,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: -90
+        "bites=3,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: 180
+        "bites=3,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:glow_berry_meringue_pie
+            yaw: 90
+      variants:
+        "bites=0,facing=north":
+          appearance: "bites=0,facing=north"
+        "bites=0,facing=east":
+          appearance: "bites=0,facing=east"
+        "bites=0,facing=south":
+          appearance: "bites=0,facing=south"
+        "bites=0,facing=west":
+          appearance: "bites=0,facing=west"
+        "bites=1,facing=north":
+          appearance: "bites=1,facing=north"
+        "bites=1,facing=east":
+          appearance: "bites=1,facing=east"
+        "bites=1,facing=south":
+          appearance: "bites=1,facing=south"
+        "bites=1,facing=west":
+          appearance: "bites=1,facing=west"
+        "bites=2,facing=north":
+          appearance: "bites=2,facing=north"
+        "bites=2,facing=east":
+          appearance: "bites=2,facing=east"
+        "bites=2,facing=south":
+          appearance: "bites=2,facing=south"
+        "bites=2,facing=west":
+          appearance: "bites=2,facing=west"
+        "bites=3,facing=north":
+          appearance: "bites=3,facing=north"
+        "bites=3,facing=east":
+          appearance: "bites=3,facing=east"
+        "bites=3,facing=south":
+          appearance: "bites=3,facing=south"
+        "bites=3,facing=west":
+          appearance: "bites=3,facing=west"
+  brewinandchewin:heating_cask:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:heating_cask
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+      appearances:
+        "facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:heating_cask
+        "facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:heating_cask
+            yaw: 180
+        "facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:heating_cask
+            yaw: 90
+        "facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:heating_cask
+            yaw: -90
+      variants:
+        "facing=north":
+          appearance: "facing=north"
+        "facing=south":
+          appearance: "facing=south"
+        "facing=west":
+          appearance: "facing=west"
+        "facing=east":
+          appearance: "facing=east"
+  brewinandchewin:keg:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:keg
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        vertical:
+          type: boolean
+          default: false
+      appearances:
+        "facing=north,vertical=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:keg
+        "facing=south,vertical=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:keg
+            yaw: 180
+        "facing=west,vertical=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:keg
+            yaw: 90
+        "facing=east,vertical=false":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:keg
+            yaw: -90
+        "facing=north,vertical=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:keg
+        "facing=south,vertical=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:keg
+            yaw: 180
+        "facing=west,vertical=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:keg
+            yaw: 90
+        "facing=east,vertical=true":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:keg
+            yaw: -90
+      variants:
+        "facing=north,vertical=false":
+          appearance: "facing=north,vertical=false"
+        "facing=south,vertical=false":
+          appearance: "facing=south,vertical=false"
+        "facing=west,vertical=false":
+          appearance: "facing=west,vertical=false"
+        "facing=east,vertical=false":
+          appearance: "facing=east,vertical=false"
+        "facing=north,vertical=true":
+          appearance: "facing=north,vertical=true"
+        "facing=south,vertical=true":
+          appearance: "facing=south,vertical=true"
+        "facing=west,vertical=true":
+          appearance: "facing=west,vertical=true"
+        "facing=east,vertical=true":
+          appearance: "facing=east,vertical=true"
+  brewinandchewin:pizza:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:pizza
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        servings:
+          type: int
+          default: 3
+          min: 0
+          max: 3
+      appearances:
+        "servings=3":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pizza
+        "servings=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pizza
+        "servings=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pizza
+        "servings=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pizza
+      variants:
+        "servings=3":
+          appearance: "servings=3"
+        "servings=2":
+          appearance: "servings=2"
+        "servings=1":
+          appearance: "servings=1"
+        "servings=0":
+          appearance: "servings=0"
+  brewinandchewin:pumpkin_roll:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:pumpkin_roll
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        bites:
+          type: int
+          default: 0
+          min: 0
+          max: 5
+        facing:
+          type: 4-direction
+          default: north
+      appearances:
+        "bites=0,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+        "bites=0,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: -90
+        "bites=0,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 180
+        "bites=0,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 90
+        "bites=1,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+        "bites=1,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: -90
+        "bites=1,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 180
+        "bites=1,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 90
+        "bites=2,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+        "bites=2,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: -90
+        "bites=2,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 180
+        "bites=2,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 90
+        "bites=3,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+        "bites=3,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: -90
+        "bites=3,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 180
+        "bites=3,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 90
+        "bites=4,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+        "bites=4,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: -90
+        "bites=4,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 180
+        "bites=4,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 90
+        "bites=5,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+        "bites=5,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: -90
+        "bites=5,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 180
+        "bites=5,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:pumpkin_roll
+            yaw: 90
+      variants:
+        "bites=0,facing=north":
+          appearance: "bites=0,facing=north"
+        "bites=0,facing=east":
+          appearance: "bites=0,facing=east"
+        "bites=0,facing=south":
+          appearance: "bites=0,facing=south"
+        "bites=0,facing=west":
+          appearance: "bites=0,facing=west"
+        "bites=1,facing=north":
+          appearance: "bites=1,facing=north"
+        "bites=1,facing=east":
+          appearance: "bites=1,facing=east"
+        "bites=1,facing=south":
+          appearance: "bites=1,facing=south"
+        "bites=1,facing=west":
+          appearance: "bites=1,facing=west"
+        "bites=2,facing=north":
+          appearance: "bites=2,facing=north"
+        "bites=2,facing=east":
+          appearance: "bites=2,facing=east"
+        "bites=2,facing=south":
+          appearance: "bites=2,facing=south"
+        "bites=2,facing=west":
+          appearance: "bites=2,facing=west"
+        "bites=3,facing=north":
+          appearance: "bites=3,facing=north"
+        "bites=3,facing=east":
+          appearance: "bites=3,facing=east"
+        "bites=3,facing=south":
+          appearance: "bites=3,facing=south"
+        "bites=3,facing=west":
+          appearance: "bites=3,facing=west"
+        "bites=4,facing=north":
+          appearance: "bites=4,facing=north"
+        "bites=4,facing=east":
+          appearance: "bites=4,facing=east"
+        "bites=4,facing=south":
+          appearance: "bites=4,facing=south"
+        "bites=4,facing=west":
+          appearance: "bites=4,facing=west"
+        "bites=5,facing=north":
+          appearance: "bites=5,facing=north"
+        "bites=5,facing=east":
+          appearance: "bites=5,facing=east"
+        "bites=5,facing=south":
+          appearance: "bites=5,facing=south"
+        "bites=5,facing=west":
+          appearance: "bites=5,facing=west"
+  brewinandchewin:quiche:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:quiche
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        bites:
+          type: int
+          default: 0
+          min: 0
+          max: 3
+        facing:
+          type: 4-direction
+          default: north
+      appearances:
+        "bites=0,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: -90
+        "bites=0,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+        "bites=0,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: 180
+        "bites=0,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: 90
+        "bites=1,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: -90
+        "bites=1,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+        "bites=1,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: 180
+        "bites=1,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: 90
+        "bites=2,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: -90
+        "bites=2,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+        "bites=2,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: 180
+        "bites=2,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: 90
+        "bites=3,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: -90
+        "bites=3,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+        "bites=3,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: 180
+        "bites=3,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:quiche
+            yaw: 90
+      variants:
+        "bites=0,facing=east":
+          appearance: "bites=0,facing=east"
+        "bites=0,facing=north":
+          appearance: "bites=0,facing=north"
+        "bites=0,facing=south":
+          appearance: "bites=0,facing=south"
+        "bites=0,facing=west":
+          appearance: "bites=0,facing=west"
+        "bites=1,facing=east":
+          appearance: "bites=1,facing=east"
+        "bites=1,facing=north":
+          appearance: "bites=1,facing=north"
+        "bites=1,facing=south":
+          appearance: "bites=1,facing=south"
+        "bites=1,facing=west":
+          appearance: "bites=1,facing=west"
+        "bites=2,facing=east":
+          appearance: "bites=2,facing=east"
+        "bites=2,facing=north":
+          appearance: "bites=2,facing=north"
+        "bites=2,facing=south":
+          appearance: "bites=2,facing=south"
+        "bites=2,facing=west":
+          appearance: "bites=2,facing=west"
+        "bites=3,facing=east":
+          appearance: "bites=3,facing=east"
+        "bites=3,facing=north":
+          appearance: "bites=3,facing=north"
+        "bites=3,facing=south":
+          appearance: "bites=3,facing=south"
+        "bites=3,facing=west":
+          appearance: "bites=3,facing=west"
+  brewinandchewin:red_grape_bush:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:red_grape_bush
+    settings:
+      hardness: 0
+      resistance: 0
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.crop.break
+        place: minecraft:item.crop.plant
+        hit: minecraft:block.grass.hit
+        step: minecraft:block.grass.step
+        fall: minecraft:block.grass.fall
+      tags:
+        - minecraft:mineable/axe
+        - minecraft:crops
+    behaviors:
+      - type: liquid_flowable_block
+      - type: crop_block
+        grow_speed: 0.125
+      - type: bush_block
+        bottom_blocks:
+          - minecraft:farmland
+          - minecraft:dirt
+          - brewinandchewin:rich_soil
+          - brewinandchewin:rich_soil_farmland
+    states:
+      properties:
+        age:
+          type: int
+          default: 0
+          min: 0
+          max: 2
+      appearances:
+        "age=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_bush
+        "age=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_bush
+        "age=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_bush
+      variants:
+        "age=0":
+          appearance: "age=0"
+        "age=1":
+          appearance: "age=1"
+        "age=2":
+          appearance: "age=2"
+  brewinandchewin:red_grape_stem:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:red_grape_stem
+    settings:
+      hardness: 0
+      resistance: 0
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.crop.break
+        place: minecraft:item.crop.plant
+        hit: minecraft:block.grass.hit
+        step: minecraft:block.grass.step
+        fall: minecraft:block.grass.fall
+      tags:
+        - minecraft:mineable/axe
+        - minecraft:crops
+    behaviors:
+      - type: liquid_flowable_block
+      - type: crop_block
+        grow_speed: 0.125
+      - type: bush_block
+        bottom_blocks:
+          - minecraft:farmland
+          - minecraft:dirt
+          - brewinandchewin:rich_soil
+          - brewinandchewin:rich_soil_farmland
+    states:
+      properties:
+        age:
+          type: int
+          default: 0
+          min: 0
+          max: 3
+        axis:
+          type: axis
+          default: y
+      appearances:
+        "age=0,axis=x":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_stem
+        "age=0,axis=z":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_stem
+            yaw: -90
+        "age=1,axis=x":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_stem
+        "age=1,axis=z":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_stem
+            yaw: -90
+        "age=2,axis=x":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_stem
+        "age=2,axis=z":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_stem
+            yaw: -90
+        "age=3,axis=x":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_stem
+        "age=3,axis=z":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:red_grape_stem
+            yaw: -90
+      variants:
+        "age=0,axis=x":
+          appearance: "age=0,axis=x"
+        "age=0,axis=z":
+          appearance: "age=0,axis=z"
+        "age=1,axis=x":
+          appearance: "age=1,axis=x"
+        "age=1,axis=z":
+          appearance: "age=1,axis=z"
+        "age=2,axis=x":
+          appearance: "age=2,axis=x"
+        "age=2,axis=z":
+          appearance: "age=2,axis=z"
+        "age=3,axis=x":
+          appearance: "age=3,axis=x"
+        "age=3,axis=z":
+          appearance: "age=3,axis=z"
+  brewinandchewin:red_rope_grape:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:red_rope_grape
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      auto_state:
+        type: solid
+        id: brewinandchewin_carrier_solid
+      transparent: true
+      entity_renderer:
+        item: brewinandchewin:red_rope_grape
+  brewinandchewin:rich_chocolate_cake:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:rich_chocolate_cake
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        bites:
+          type: int
+          default: 0
+          min: 0
+          max: 5
+        facing:
+          type: 4-direction
+          default: north
+      appearances:
+        "bites=0,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+        "bites=0,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: -90
+        "bites=0,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 180
+        "bites=0,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 90
+        "bites=1,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+        "bites=1,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: -90
+        "bites=1,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 180
+        "bites=1,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 90
+        "bites=2,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+        "bites=2,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: -90
+        "bites=2,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 180
+        "bites=2,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 90
+        "bites=3,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+        "bites=3,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: -90
+        "bites=3,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 180
+        "bites=3,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 90
+        "bites=4,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+        "bites=4,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: -90
+        "bites=4,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 180
+        "bites=4,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 90
+        "bites=5,facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+        "bites=5,facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: -90
+        "bites=5,facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 180
+        "bites=5,facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:rich_chocolate_cake
+            yaw: 90
+      variants:
+        "bites=0,facing=north":
+          appearance: "bites=0,facing=north"
+        "bites=0,facing=east":
+          appearance: "bites=0,facing=east"
+        "bites=0,facing=south":
+          appearance: "bites=0,facing=south"
+        "bites=0,facing=west":
+          appearance: "bites=0,facing=west"
+        "bites=1,facing=north":
+          appearance: "bites=1,facing=north"
+        "bites=1,facing=east":
+          appearance: "bites=1,facing=east"
+        "bites=1,facing=south":
+          appearance: "bites=1,facing=south"
+        "bites=1,facing=west":
+          appearance: "bites=1,facing=west"
+        "bites=2,facing=north":
+          appearance: "bites=2,facing=north"
+        "bites=2,facing=east":
+          appearance: "bites=2,facing=east"
+        "bites=2,facing=south":
+          appearance: "bites=2,facing=south"
+        "bites=2,facing=west":
+          appearance: "bites=2,facing=west"
+        "bites=3,facing=north":
+          appearance: "bites=3,facing=north"
+        "bites=3,facing=east":
+          appearance: "bites=3,facing=east"
+        "bites=3,facing=south":
+          appearance: "bites=3,facing=south"
+        "bites=3,facing=west":
+          appearance: "bites=3,facing=west"
+        "bites=4,facing=north":
+          appearance: "bites=4,facing=north"
+        "bites=4,facing=east":
+          appearance: "bites=4,facing=east"
+        "bites=4,facing=south":
+          appearance: "bites=4,facing=south"
+        "bites=4,facing=west":
+          appearance: "bites=4,facing=west"
+        "bites=5,facing=north":
+          appearance: "bites=5,facing=north"
+        "bites=5,facing=east":
+          appearance: "bites=5,facing=east"
+        "bites=5,facing=south":
+          appearance: "bites=5,facing=south"
+        "bites=5,facing=west":
+          appearance: "bites=5,facing=west"
+  brewinandchewin:scarlet_cheese_wheel:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:scarlet_cheese_wheel
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        servings:
+          type: int
+          default: 3
+          min: 0
+          max: 3
+      appearances:
+        "servings=3":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:scarlet_cheese_wheel
+        "servings=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:scarlet_cheese_wheel
+        "servings=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:scarlet_cheese_wheel
+        "servings=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:scarlet_cheese_wheel
+      variants:
+        "servings=3":
+          appearance: "servings=3"
+        "servings=2":
+          appearance: "servings=2"
+        "servings=1":
+          appearance: "servings=1"
+        "servings=0":
+          appearance: "servings=0"
+  brewinandchewin:trellis:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:trellis
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        axis:
+          type: axis
+          default: y
+        part:
+          type: string
+          default: "single"
+          values:
+            - "single"
+            - "bottom"
+            - "middle"
+            - "top"
+      appearances:
+        "axis=x,part=single":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:trellis
+            yaw: -90
+        "axis=x,part=bottom":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:trellis
+            yaw: -90
+        "axis=x,part=middle":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:trellis
+            yaw: -90
+        "axis=x,part=top":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:trellis
+            yaw: -90
+        "axis=z,part=single":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:trellis
+        "axis=z,part=bottom":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:trellis
+        "axis=z,part=middle":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:trellis
+        "axis=z,part=top":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:trellis
+      variants:
+        "axis=x,part=single":
+          appearance: "axis=x,part=single"
+        "axis=x,part=bottom":
+          appearance: "axis=x,part=bottom"
+        "axis=x,part=middle":
+          appearance: "axis=x,part=middle"
+        "axis=x,part=top":
+          appearance: "axis=x,part=top"
+        "axis=z,part=single":
+          appearance: "axis=z,part=single"
+        "axis=z,part=bottom":
+          appearance: "axis=z,part=bottom"
+        "axis=z,part=middle":
+          appearance: "axis=z,part=middle"
+        "axis=z,part=top":
+          appearance: "axis=z,part=top"
+  brewinandchewin:trellis_grape:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:trellis_grape
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      auto_state:
+        type: solid
+        id: brewinandchewin_carrier_solid
+      transparent: true
+      entity_renderer:
+        item: brewinandchewin:trellis_grape
+        yaw: -90
+  brewinandchewin:unripe_flaxen_cheese_wheel:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:unripe_flaxen_cheese_wheel
+    settings:
+      hardness: 0
+      resistance: 0
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.crop.break
+        place: minecraft:item.crop.plant
+        hit: minecraft:block.grass.hit
+        step: minecraft:block.grass.step
+        fall: minecraft:block.grass.fall
+      tags:
+        - minecraft:mineable/axe
+        - minecraft:crops
+    behaviors:
+      - type: liquid_flowable_block
+      - type: crop_block
+        grow_speed: 0.125
+      - type: bush_block
+        bottom_blocks:
+          - minecraft:farmland
+          - minecraft:dirt
+          - brewinandchewin:rich_soil
+          - brewinandchewin:rich_soil_farmland
+    states:
+      properties:
+        age:
+          type: int
+          default: 0
+          min: 0
+          max: 1
+      appearances:
+        "age=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:unripe_flaxen_cheese_wheel
+        "age=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:unripe_flaxen_cheese_wheel
+      variants:
+        "age=0":
+          appearance: "age=0"
+        "age=1":
+          appearance: "age=1"
+  brewinandchewin:unripe_scarlet_cheese_wheel:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:unripe_scarlet_cheese_wheel
+    settings:
+      hardness: 0
+      resistance: 0
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.crop.break
+        place: minecraft:item.crop.plant
+        hit: minecraft:block.grass.hit
+        step: minecraft:block.grass.step
+        fall: minecraft:block.grass.fall
+      tags:
+        - minecraft:mineable/axe
+        - minecraft:crops
+    behaviors:
+      - type: liquid_flowable_block
+      - type: crop_block
+        grow_speed: 0.125
+      - type: bush_block
+        bottom_blocks:
+          - minecraft:farmland
+          - minecraft:dirt
+          - brewinandchewin:rich_soil
+          - brewinandchewin:rich_soil_farmland
+    states:
+      properties:
+        age:
+          type: int
+          default: 0
+          min: 0
+          max: 1
+      appearances:
+        "age=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:unripe_scarlet_cheese_wheel
+        "age=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:unripe_scarlet_cheese_wheel
+      variants:
+        "age=0":
+          appearance: "age=0"
+        "age=1":
+          appearance: "age=1"
+  brewinandchewin:white_grape_bush:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:white_grape_bush
+    settings:
+      hardness: 0
+      resistance: 0
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.crop.break
+        place: minecraft:item.crop.plant
+        hit: minecraft:block.grass.hit
+        step: minecraft:block.grass.step
+        fall: minecraft:block.grass.fall
+      tags:
+        - minecraft:mineable/axe
+        - minecraft:crops
+    behaviors:
+      - type: liquid_flowable_block
+      - type: crop_block
+        grow_speed: 0.125
+      - type: bush_block
+        bottom_blocks:
+          - minecraft:farmland
+          - minecraft:dirt
+          - brewinandchewin:rich_soil
+          - brewinandchewin:rich_soil_farmland
+    states:
+      properties:
+        age:
+          type: int
+          default: 0
+          min: 0
+          max: 2
+      appearances:
+        "age=0":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_bush
+        "age=1":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_bush
+        "age=2":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_bush
+      variants:
+        "age=0":
+          appearance: "age=0"
+        "age=1":
+          appearance: "age=1"
+        "age=2":
+          appearance: "age=2"
+  brewinandchewin:white_grape_stem:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:white_grape_stem
+    settings:
+      hardness: 0
+      resistance: 0
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.crop.break
+        place: minecraft:item.crop.plant
+        hit: minecraft:block.grass.hit
+        step: minecraft:block.grass.step
+        fall: minecraft:block.grass.fall
+      tags:
+        - minecraft:mineable/axe
+        - minecraft:crops
+    behaviors:
+      - type: liquid_flowable_block
+      - type: crop_block
+        grow_speed: 0.125
+      - type: bush_block
+        bottom_blocks:
+          - minecraft:farmland
+          - minecraft:dirt
+          - brewinandchewin:rich_soil
+          - brewinandchewin:rich_soil_farmland
+    states:
+      properties:
+        age:
+          type: int
+          default: 0
+          min: 0
+          max: 3
+        axis:
+          type: axis
+          default: y
+      appearances:
+        "age=0,axis=x":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_stem
+        "age=0,axis=z":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_stem
+            yaw: -90
+        "age=1,axis=x":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_stem
+        "age=1,axis=z":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_stem
+            yaw: -90
+        "age=2,axis=x":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_stem
+        "age=2,axis=z":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_stem
+            yaw: -90
+        "age=3,axis=x":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_stem
+        "age=3,axis=z":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:white_grape_stem
+            yaw: -90
+      variants:
+        "age=0,axis=x":
+          appearance: "age=0,axis=x"
+        "age=0,axis=z":
+          appearance: "age=0,axis=z"
+        "age=1,axis=x":
+          appearance: "age=1,axis=x"
+        "age=1,axis=z":
+          appearance: "age=1,axis=z"
+        "age=2,axis=x":
+          appearance: "age=2,axis=x"
+        "age=2,axis=z":
+          appearance: "age=2,axis=z"
+        "age=3,axis=x":
+          appearance: "age=3,axis=x"
+        "age=3,axis=z":
+          appearance: "age=3,axis=z"
+  brewinandchewin:white_rope_grape:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:white_rope_grape
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      auto_state:
+        type: solid
+        id: brewinandchewin_carrier_solid
+      transparent: true
+      entity_renderer:
+        item: brewinandchewin:white_rope_grape
+  brewinandchewin:wild_corn:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:wild_corn
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        half:
+          type: double_block_half
+          default: lower
+      appearances:
+        "half=lower":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:wild_corn
+        "half=upper":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:wild_corn
+      variants:
+        "half=lower":
+          appearance: "half=lower"
+        "half=upper":
+          appearance: "half=upper"
+  brewinandchewin:wild_grapes:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:wild_grapes
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+      appearances:
+        "facing=north":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:wild_grapes
+        "facing=east":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:wild_grapes
+            yaw: -90
+        "facing=south":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:wild_grapes
+            yaw: 180
+        "facing=west":
+          auto_state:
+            type: solid
+            id: brewinandchewin_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: brewinandchewin:wild_grapes
+            yaw: 90
+      variants:
+        "facing=north":
+          appearance: "facing=north"
+        "facing=east":
+          appearance: "facing=east"
+        "facing=south":
+          appearance: "facing=south"
+        "facing=west":
+          appearance: "facing=west"
+  brewinandchewin:coaster:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:coaster
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: true
+      is_redstone_conductor: true
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      auto_state:
+        type: solid
+        id: brewinandchewin_carrier_solid
+      transparent: true
+      entity_renderer:
+        item: brewinandchewin:coaster
+  brewinandchewin:ice_crate:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: brewinandchewin:ice_crate
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: true
+      is_redstone_conductor: true
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      auto_state:
+        type: solid
+        id: brewinandchewin_carrier_solid
+      transparent: true
+      entity_renderer:
+        item: brewinandchewin:ice_crate

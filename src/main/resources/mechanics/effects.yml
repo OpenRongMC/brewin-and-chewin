@@ -1,0 +1,171 @@
+items:
+  brewinandchewin:beer:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+  brewinandchewin:beer_tankard:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+  brewinandchewin:mead:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+      - {id: sweet_heart, duration: 2400, amplifier: 0, chance: 1}
+  brewinandchewin:pale_jane:
+    effects:
+      - {id: tipsy, duration: 3600, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 3000, amplifier: 0, chance: 1}
+      - {id: nourishment, duration: 2400, amplifier: 0, chance: 1}
+  brewinandchewin:egg_grog:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+      - {id: absorption, duration: 600, amplifier: 0, chance: 1}
+  brewinandchewin:glittering_grenadine:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+      - {id: glowing, duration: 600, amplifier: 0, chance: 1}
+      - {id: night_vision, duration: 600, amplifier: 0, chance: 1}
+  brewinandchewin:saccharine_rum:
+    effects:
+      - {id: tipsy, duration: 3600, amplifier: 1, chance: 1}
+      - {id: intoxication, duration: 2400, amplifier: 0, chance: 1}
+      - {id: sweet_heart, duration: 3600, amplifier: 0, chance: 1}
+  brewinandchewin:salty_folly:
+    effects:
+      - {id: tipsy, duration: 3600, amplifier: 1, chance: 1}
+      - {id: intoxication, duration: 3000, amplifier: 0, chance: 1}
+      - {id: water_breathing, duration: 1800, amplifier: 0, chance: 1}
+  brewinandchewin:bloody_mary:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 1, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+      - {id: raging, duration: 1200, amplifier: 0, chance: 1}
+  brewinandchewin:red_rum:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 2, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+      - {id: raging, duration: 2400, amplifier: 0, chance: 1}
+  brewinandchewin:strongroot_ale:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 1, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+      - {id: resistance, duration: 600, amplifier: 0, chance: 1}
+  brewinandchewin:steel_toe_stout:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 2, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+      - {id: resistance, duration: 1200, amplifier: 0, chance: 1}
+  brewinandchewin:dread_nog:
+    effects:
+      - {id: tipsy, duration: 4800, amplifier: 2, chance: 1}
+      - {id: intoxication, duration: 4200, amplifier: 0, chance: 1}
+      - {id: bad_omen, duration: 72000, amplifier: 0, chance: 1}
+  brewinandchewin:withering_dross:
+    effects:
+      - {id: tipsy, duration: 3600, amplifier: 2, chance: 1}
+      - {id: intoxication, duration: 3000, amplifier: 0, chance: 1}
+      - {id: blindness, duration: 200, amplifier: 0, chance: 1}
+      - {id: weakness, duration: 3000, amplifier: 0, chance: 1}
+      - {id: slowness, duration: 3000, amplifier: 0, chance: 1}
+      - {id: wither, duration: 1200, amplifier: 0, chance: 1}
+  brewinandchewin:kombucha:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+      - {id: haste, duration: 1200, amplifier: 1, chance: 1}
+  brewinandchewin:vegetable_omelet:
+    effects:
+      - {id: nourishment, duration: 3600, amplifier: 0, chance: 1}
+  brewinandchewin:creamy_onion_soup:
+    effects:
+      - {id: nourishment, duration: 6000, amplifier: 0, chance: 1}
+  brewinandchewin:cheesy_pasta:
+    effects:
+      - {id: nourishment, duration: 6000, amplifier: 0, chance: 1}
+  brewinandchewin:horror_lasagna:
+    effects:
+      - {id: nourishment, duration: 6000, amplifier: 0, chance: 1}
+  brewinandchewin:scarlet_pierogi:
+    effects:
+      - {id: nourishment, duration: 8400, amplifier: 0, chance: 1}
+  brewinandchewin:fiery_fondue:
+    effects:
+      - {id: nourishment, duration: 8400, amplifier: 0, chance: 1}
+  brewinandchewin:slice_of_rich_chocolate_cake:
+    effects:
+      - {id: speed, duration: 400, amplifier: 0, chance: 1}
+  brewinandchewin:slice_of_glow_berry_meringue_pie:
+    effects:
+      - {id: speed, duration: 600, amplifier: 0, chance: 1}
+  brewinandchewin:slice_of_pumpkin_roll:
+    effects:
+      - {id: regeneration, duration: 160, amplifier: 0, chance: 1}
+  brewinandchewin:rice_pudding:
+    effects:
+      - {id: nourishment, duration: 3600, amplifier: 0, chance: 1}
+  brewinandchewin:glow_brownie:
+    effects:
+      - {id: speed, duration: 800, amplifier: 0, chance: 1}
+  brewinandchewin:apple_turnover:
+    effects:
+      - {id: speed, duration: 400, amplifier: 0, chance: 1}
+  brewinandchewin:raw_croissant:
+    effects:
+      - {id: hunger, duration: 600, amplifier: 0, chance: 0.5}
+  brewinandchewin:chopped_liver:
+    effects:
+      - {id: nourishment, duration: 6000, amplifier: 0, chance: 1}
+  brewinandchewin:maple_fudge:
+    effects:
+      - {id: speed, duration: 800, amplifier: 0, chance: 1}
+  brewinandchewin:innards:
+    effects:
+      - {id: hunger, duration: 600, amplifier: 0, chance: 1}
+  brewinandchewin:corn_dough:
+    effects:
+      - {id: hunger, duration: 600, amplifier: 0, chance: 0.5}
+  brewinandchewin:raw_muffin:
+    effects:
+      - {id: hunger, duration: 600, amplifier: 0, chance: 0.5}
+  brewinandchewin:grits:
+    effects:
+      - {id: nourishment, duration: 600, amplifier: 0, chance: 1}
+  brewinandchewin:cocoa_fudge:
+    effects:
+      - {id: speed, duration: 800, amplifier: 0, chance: 1}
+
+  brewinandchewin:red_wine:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+  brewinandchewin:white_wine:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+  brewinandchewin:currant_wine:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+  brewinandchewin:verruca_wine:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+  brewinandchewin:twisted_wine:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+  brewinandchewin:rice_wine:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+  brewinandchewin:vodka:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}
+  brewinandchewin:old_wine:
+    effects:
+      - {id: tipsy, duration: 2400, amplifier: 0, chance: 1}
+      - {id: intoxication, duration: 1800, amplifier: 0, chance: 1}

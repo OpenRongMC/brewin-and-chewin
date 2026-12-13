@@ -1,0 +1,282 @@
+recipes:
+- id: brewinandchewin:paper_apple_jelly
+  time: 200
+  result: brewinandchewin:apple_jelly
+  count: 1
+  ingredients:
+  - - minecraft:apple
+  - - minecraft:apple
+  - - minecraft:apple
+  - - minecraft:sugar
+  container: minecraft:glass_bottle
+- id: brewinandchewin:paper_glow_berry_marmalade
+  time: 200
+  result: brewinandchewin:glow_berry_marmalade
+  count: 1
+  ingredients:
+  - - minecraft:glow_berries
+  - - minecraft:glow_berries
+  - - minecraft:glow_berries
+  - - minecraft:sugar
+  container: minecraft:glass_bottle
+- id: brewinandchewin:paper_sweet_berry_jam
+  time: 200
+  result: brewinandchewin:sweet_berry_jam
+  count: 1
+  ingredients:
+  - - minecraft:sweet_berries
+  - - minecraft:sweet_berries
+  - - minecraft:sweet_berries
+  - - minecraft:sugar
+  container: minecraft:glass_bottle
+- id: brewinandchewin:paper_beer_from_water
+  time: 4800
+  result: brewinandchewin:beer
+  count: 1
+  ingredients:
+  - &id001
+    - minecraft:water_bucket
+  - - farmersdelight:wheat_dough
+  - - minecraft:wheat_seeds
+  - - minecraft:brown_mushroom
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_bloody_mary_from_vodka
+  time: 4800
+  result: brewinandchewin:bloody_mary
+  count: 1
+  ingredients:
+  - - brewinandchewin:vodka
+  - - farmersdelight:tomato
+  - &id002
+    - farmersdelight:cabbage
+  - - minecraft:sweet_berries
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_currant_wine_from_water
+  time: 4800
+  result: brewinandchewin:currant_wine
+  count: 1
+  ingredients:
+  - *id001
+  - - minecraft:sweet_berries
+  - - minecraft:sweet_berries
+  - - minecraft:sweet_berries
+  container: minecraft:glass_bottle
+  machine: keg
+- id: brewinandchewin:paper_dread_nog_from_egg_grog
+  time: 4800
+  result: brewinandchewin:dread_nog
+  count: 1
+  ingredients:
+  - - brewinandchewin:egg_grog
+  - - minecraft:ominous_bottle
+  - - minecraft:turtle_egg
+  - - minecraft:fermented_spider_eye
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_egg_grog_from_milk
+  time: 4800
+  result: brewinandchewin:egg_grog
+  count: 1
+  ingredients:
+  - - minecraft:milk_bucket
+    - farmersdelight:milk_bottle
+  - - minecraft:egg
+  - *id002
+  - - minecraft:sugar
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_glittering_grenadine_from_water
+  time: 4800
+  result: brewinandchewin:glittering_grenadine
+  count: 1
+  ingredients:
+  - *id001
+  - - minecraft:glow_berries
+  - - minecraft:glowstone_dust
+  - - minecraft:glow_ink_sac
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_jerky
+  time: 4800
+  result: brewinandchewin:jerky
+  count: 3
+  ingredients:
+  - &id003
+    - minecraft:beef
+    - minecraft:porkchop
+    - minecraft:mutton
+  - *id003
+  - *id003
+  machine: keg
+- id: brewinandchewin:paper_mead_from_honey
+  time: 4800
+  result: brewinandchewin:mead
+  count: 1
+  ingredients:
+  - - minecraft:honey_bottle
+  - - minecraft:wheat
+  - - minecraft:wheat_seeds
+  - - minecraft:sweet_berries
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_pale_jane_from_rice_wine
+  time: 4800
+  result: brewinandchewin:pale_jane
+  count: 1
+  ingredients:
+  - - brewinandchewin:rice_wine
+  - - minecraft:honey_bottle
+  - - farmersdelight:tree_bark
+  - - minecraft:lily_of_the_valley
+  - - minecraft:sugar
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_red_rum_from_bloody_mary
+  time: 4800
+  result: brewinandchewin:red_rum
+  count: 1
+  ingredients:
+  - - brewinandchewin:bloody_mary
+  - - minecraft:crimson_fungus
+  - - minecraft:nether_wart
+  - - minecraft:fermented_spider_eye
+  - - minecraft:shroomlight
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_red_wine_from_water
+  time: 4800
+  result: brewinandchewin:red_wine
+  count: 1
+  ingredients:
+  - *id001
+  - - brewinandchewin:red_grapes
+  - - brewinandchewin:red_grapes
+  - - brewinandchewin:red_grapes
+  container: minecraft:glass_bottle
+  machine: keg
+- id: brewinandchewin:paper_rice_wine_from_water
+  time: 4800
+  result: brewinandchewin:rice_wine
+  count: 1
+  ingredients:
+  - *id001
+  - - farmersdelight:rice
+  - - minecraft:brown_mushroom
+  container: minecraft:glass_bottle
+  machine: keg
+- id: brewinandchewin:paper_saccharine_rum_from_mead
+  time: 4800
+  result: brewinandchewin:saccharine_rum
+  count: 1
+  ingredients:
+  - - brewinandchewin:mead
+  - - minecraft:sweet_berries
+  - - minecraft:sugar_cane
+  - - minecraft:melon
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_salty_folly_from_vodka
+  time: 4800
+  result: brewinandchewin:salty_folly
+  count: 1
+  ingredients:
+  - - brewinandchewin:vodka
+  - - minecraft:sea_pickle
+  - - minecraft:dried_kelp
+  - - minecraft:seagrass
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_steel_toe_stout_from_strongroot_ale
+  time: 4800
+  result: brewinandchewin:steel_toe_stout
+  count: 1
+  ingredients:
+  - - brewinandchewin:strongroot_ale
+  - - minecraft:iron_ingot
+  - - minecraft:crimson_fungus
+  - - minecraft:nether_wart
+  - - minecraft:wheat
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_strongroot_ale_from_beer
+  time: 4800
+  result: brewinandchewin:strongroot_ale
+  count: 1
+  ingredients:
+  - - brewinandchewin:beer
+  - - minecraft:beetroot
+  - &id004
+    - minecraft:potato
+  - - minecraft:brown_mushroom
+  - - brewinandchewin:jerky
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_twisted_wine_from_water
+  time: 4800
+  result: brewinandchewin:twisted_wine
+  count: 1
+  ingredients:
+  - *id001
+  - - minecraft:warped_fungus
+  - - minecraft:warped_fungus
+  - - minecraft:warped_fungus
+  container: minecraft:glass_bottle
+  machine: keg
+- id: brewinandchewin:paper_verruca_wine_from_water
+  time: 4800
+  result: brewinandchewin:verruca_wine
+  count: 1
+  ingredients:
+  - *id001
+  - - minecraft:nether_wart
+  - - minecraft:nether_wart
+  - - minecraft:nether_wart
+  container: minecraft:glass_bottle
+  machine: keg
+- id: brewinandchewin:paper_vodka_from_water
+  time: 4800
+  result: brewinandchewin:vodka
+  count: 1
+  ingredients:
+  - *id001
+  - *id004
+  - - minecraft:wheat
+  - - minecraft:wheat_seeds
+  container: minecraft:glass_bottle
+  machine: keg
+- id: brewinandchewin:paper_white_wine_from_water
+  time: 4800
+  result: brewinandchewin:white_wine
+  count: 1
+  ingredients:
+  - *id001
+  - - brewinandchewin:white_grapes
+  - - brewinandchewin:white_grapes
+  - - brewinandchewin:white_grapes
+  container: minecraft:glass_bottle
+  machine: keg
+- id: brewinandchewin:paper_withering_dross_from_salty_folly
+  time: 4800
+  result: brewinandchewin:withering_dross
+  count: 1
+  ingredients:
+  - - brewinandchewin:salty_folly
+  - - minecraft:wither_rose
+  - - minecraft:ink_sac
+  - - minecraft:nether_wart
+  - - minecraft:bone
+  container: brewinandchewin:tankard
+  machine: keg
+- id: brewinandchewin:paper_kombucha
+  time: 9600
+  result: brewinandchewin:kombucha
+  count: 1
+  ingredients:
+  - - brewinandchewin:vodka
+  - - minecraft:carrot
+  - - minecraft:sweet_berries
+  - - minecraft:dried_kelp
+  container: brewinandchewin:tankard
+  machine: keg
